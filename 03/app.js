@@ -41,18 +41,9 @@ function getSum(numA, numB, numC) {
     const a = Math.round(parseInt(numA));
     const b = Math.round(parseInt(numB));
     const c = Math.round(parseInt(numC));
-
-    let smallest = numA;
-
-    if(numB < smallest) {
-        smallest = numB;
-    }
-
-    if(numC < smallest) {
-        smallest = numC;
-    }
-
-    return numA + numB + numC - smallest;
+    const arr = [a, b, c].sort((a,b) => a - b);
+    
+    return arr[0] + arr[1];
 }
 
 
