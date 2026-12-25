@@ -32,3 +32,21 @@ function getSum(a, b, c) {
         return resultB + resultA;
     }
 }
+
+const resultGetSum = getSum(a, b, c);
+console.log(resultGetSum);
+
+const isEven = function (resultGetSum) {
+    if (typeof resultGetSum !== 'number') {
+        return null;
+    }
+
+    else if (resultGetSum % 2 === 0) {
+        return true;
+    }
+    else {
+        return false;
+    }
+}
+const resultIsEven = isEven(resultGetSum);
+console.log(resultIsEven);
