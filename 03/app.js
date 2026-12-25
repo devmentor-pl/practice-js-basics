@@ -50,3 +50,18 @@ const isEven = function (resultGetSum) {
 }
 const resultIsEven = isEven(resultGetSum);
 console.log(resultIsEven);
+
+function showInfo(resultGetSum, resultIsEven) {
+    switch (resultIsEven) {
+        case null:
+            console.log('Podany argument ' + resultGetSum + ' nie jest liczbą');
+            break;
+        case true:
+            console.log('Podany argument ' + resultGetSum + ' jest parzysty');
+            break;
+        case false:
+            console.log('Podany argument ' + resultGetSum + ' jest nieparzysty');
+            break
+    }
+}
+showInfo(resultGetSum, resultIsEven);
