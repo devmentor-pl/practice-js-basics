@@ -11,7 +11,7 @@ function createArray(min, max) {
     return array;
 }
 const numbers = createArray(min, max);
-console.log(numbers)
+console.log(numbers);
 
 function getLargest(numbers) {
     numbers.sort(function (a, b) {
@@ -23,4 +23,13 @@ function getLargest(numbers) {
 const largest = getLargest(numbers);
 console.log(largest);
 
-
+function getAvg(largest) {
+    let sum = 0;
+    largest.forEach(function (large) {
+        sum += large;
+    });
+    const avgResult = sum / largest.length;
+    return avgResult;
+}
+const avg = getAvg(largest);
+console.log(avg);
