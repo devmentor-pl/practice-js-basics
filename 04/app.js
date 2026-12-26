@@ -12,3 +12,15 @@ function createArray(min, max) {
 }
 const numbers = createArray(min, max);
 console.log(numbers)
+
+function getLargest(numbers) {
+    numbers.sort(function (a, b) {
+        return b - a;
+    });
+    const result = numbers.slice(0, 10);
+    return result;
+}
+const largest = getLargest(numbers);
+console.log(largest);
+
+
