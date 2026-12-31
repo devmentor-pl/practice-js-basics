@@ -18,19 +18,12 @@ function randomNumber(min, max) {
 }
 
 function getSum(a, b, c) {
-    const resultA = parseInt(a);
-    const resultB = parseInt(b);
-    const resultC = parseInt(c);
+    const numbers = [parseInt(a), parseInt(b), parseInt(c)];
 
-    if (resultA <= resultB && resultA <= resultC) {
-        return resultB + resultC;
-    }
-    else if (resultB <= resultA && resultB <= resultC) {
-        return resultA + resultC;
-    }
-    else {
-        return resultB + resultA;
-    }
+    numbers.sort(function (a, b) {
+        return b - a;
+    });
+    return numbers[0] + numbers[1];
 }
 
 const resultGetSum = getSum(a, b, c);

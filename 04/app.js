@@ -24,6 +24,9 @@ const largest = getLargest(numbers);
 console.log(largest);
 
 function getAvg(largest) {
+    if(largest.length === 0) {
+        return null;
+    }
     let sum = 0;
     largest.forEach(function (large) {
         sum += large;

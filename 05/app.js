@@ -29,7 +29,7 @@ Student.prototype.getAverageGrade = function (subject) {
             sum += grade;
         });
         const avgGrade = sum / grades.length
-        return avgGrade;
+        return parseFloat(avgGrade.toFixed(2));
     } else {
         const gradesArray = Object.values(this.grades);
         let sum = 0;
